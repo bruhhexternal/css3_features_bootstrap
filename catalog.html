@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Catalog</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+
+    <h1 class="text-center mb-4">
+        Product Catalog
+    </h1>
+
+    <div class="row">
+
+        <!-- Product 1 -->
+
+        <div class="col-md-3 mb-4">
+
+            <div class="card shadow">
+
+                <img src="https://via.placeholder.com/250"
+                class="card-img-top">
+
+                <div class="card-body text-center">
+
+                    <h5>Watch</h5>
+
+                    <p>₹1500</p>
+
+                    <button class="btn btn-primary"
+                    onclick="addToCart('Watch',1500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Product 2 -->
+
+        <div class="col-md-3 mb-4">
+
+            <div class="card shadow">
+
+                <img src="https://via.placeholder.com/250"
+                class="card-img-top">
+
+                <div class="card-body text-center">
+
+                    <h5>Shoes</h5>
+
+                    <p>₹2500</p>
+
+                    <button class="btn btn-primary"
+                    onclick="addToCart('Shoes',2500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Product 3 -->
+
+        <div class="col-md-3 mb-4">
+
+            <div class="card shadow">
+
+                <img src="https://via.placeholder.com/250"
+                class="card-img-top">
+
+                <div class="card-body text-center">
+
+                    <h5>Bag</h5>
+
+                    <p>₹1800</p>
+
+                    <button class="btn btn-primary"
+                    onclick="addToCart('Bag',1800)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <a href="cart.html">
+
+        <button class="btn btn-success">
+            Go To Cart
+        </button>
+
+    </a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
